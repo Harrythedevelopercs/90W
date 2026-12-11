@@ -1,0 +1,132 @@
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/assets/fonts/p/fa-regular-400.eot");
+  src: url("/assets/fonts/p/fa-regular-400.eot") format("embedded-opentype"), 
+       url("/assets/fonts/p/fa-regular-400.woff2") format("woff2"), 
+       url("/assets/fonts/p/fa-regular-400.woff") format("woff"), 
+       url("/assets/fonts/p/fa-regular-400.ttf") format("truetype"), 
+       url("/assets/fonts/p/fa-regular-400.svg") format("svg"); 
+}
+
+.fab {
+  font-family: 'Font Awesome 5 Brands';
+  font-weight: 400; }
+
+
+@font-face {
+  font-family: 'Font Awesome 5 Brands';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/assets/fonts/p/fa-brands-400.eot");
+  src: url("/assets/fonts/p/fa-brands-400.eot") format("embedded-opentype"), 
+       url("/assets/fonts/p/fa-brands-400.woff2") format("woff2"), 
+       url("/assets/fonts/p/fa-brands-400.woff") format("woff"), 
+       url("/assets/fonts/p/fa-brands-400.ttf") format("truetype"), 
+       url("/assets/fonts/p/fa-brands-400.svg") format("svg"); 
+}
+
+.fab {
+  font-family: 'Font Awesome 5 Brands';
+  font-weight: 400; }
+
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("/assets/fonts/p/fa-solid-900.eot");
+  src: url("/assets/fonts/p/fa-solid-900.eot") format("embedded-opentype"), 
+       url("/assets/fonts/p/fa-solid-900.woff2") format("woff2"), 
+       url("/assets/fonts/p/fa-solid-900.woff") format("woff"), 
+       url("/assets/fonts/p/fa-solid-900.ttf") format("truetype"), 
+       url("/assets/fonts/p/fa-solid-900.svg") format("svg"); 
+}
+
+.fa,
+.fas {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900; }
+
+@font-face {
+  font-family: 'fabrands400';
+  src: url("/assets/fonts/p/fabrands400.eot");
+  src: url("/assets/fonts/p/fabrands400.eot") format('embedded-opentype'),
+    url("/assets/fonts/p/fabrands400.woff2") format('woff2'),
+    url("/assets/fonts/p/fabrands400.woff") format('woff'),
+    url("/assets/fonts/p/fabrands400.ttf") format('truetype'),
+    url("/assets/fonts/p/fabrands400.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'faregular400';
+  src: url("/assets/fonts/p/faregular400.eot");
+  src: url("/assets/fonts/p/faregular400.eot") format('embedded-opentype'),
+    url("/assets/fonts/p/faregular400.woff2") format('woff2'),
+    url("/assets/fonts/p/faregular400.woff") format('woff'),
+    url("/assets/fonts/p/faregular400.ttf") format('truetype'),
+    url("/assets/fonts/p/faregular400.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'fasolid900';
+  src: url("/assets/fonts/p/fasolid900.eot");
+  src: url("/assets/fonts/p/fasolid900.eot") format('embedded-opentype'),
+    url("/assets/fonts/p/fasolid900.woff2") format('woff2'),
+    url("/assets/fonts/p/fasolid900.woff") format('woff'),
+    url("/assets/fonts/p/fasolid900.ttf") format('truetype'),
+    url("/assets/fonts/p/fasolid900.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'fav4compatibility';
+  src: url("/assets/fonts/p/fav4compatibility.eot");
+  src: url("/assets/fonts/p/fav4compatibility.eot") format('embedded-opentype'),
+    url("/assets/fonts/p/fav4compatibility.woff2") format('woff2'),
+    url("/assets/fonts/p/fav4compatibility.woff") format('woff'),
+    url("/assets/fonts/p/fav4compatibility.ttf") format('truetype'),
+    url("/assets/fonts/p/fav4compatibility.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'NeueMontrealRegular';
+  src: url("/assets/fonts/p/NeueMontrealRegular.eot");
+  src: url("/assets/fonts/p/NeueMontrealRegular.eot") format('embedded-opentype'),
+       url("/assets/fonts/p/NeueMontrealRegular.woff2") format('woff2'),
+       url("/assets/fonts/p/NeueMontrealRegular.woff") format('woff'),
+       url("/assets/fonts/p/NeueMontrealRegular.ttf") format('truetype'),
+       url("/assets/fonts/p/NeueMontrealRegular.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'MaisonNeueMedium';
+  src: url("/assets/fonts/p/MaisonNeueMedium.eot");
+  src: url("/assets/fonts/p/MaisonNeueMedium.eot") format('embedded-opentype'),
+       url("/assets/fonts/p/MaisonNeueMedium.woff2") format('woff2'),
+       url("/assets/fonts/p/MaisonNeueMedium.woff") format('woff'),
+       url("/assets/fonts/p/MaisonNeueMedium.ttf") format('truetype'),
+       url("/assets/fonts/p/MaisonNeueMedium.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'MaisonNeueBold';
+  src: url("/assets/fonts/p/MaisonNeueBold.eot");
+  src: url("/assets/fonts/p/MaisonNeueBold.eot") format('embedded-opentype'),
+       url("/assets/fonts/p/MaisonNeueBold.woff2") format('woff2'),
+       url("/assets/fonts/p/MaisonNeueBold.woff") format('woff'),
+       url("/assets/fonts/p/MaisonNeueBold.ttf") format('truetype'),
+       url("/assets/fonts/p/MaisonNeueBold.svg") format('svg');
+}
+
+@font-face {
+  font-family: 'maisonneuebook';
+  src: url("/assets/fonts/p/maisonneuebook.eot");
+  src: url("/assets/fonts/p/maisonneuebook.eot") format('embedded-opentype'),
+       url("/assets/fonts/p/maisonneuebook.woff2") format('woff2'),
+       url("/assets/fonts/p/maisonneuebook.woff") format('woff'),
+       url("/assets/fonts/p/maisonneuebook.ttf") format('truetype'),
+       url("/assets/fonts/p/maisonneuebook.svg") format('svg');
+}
